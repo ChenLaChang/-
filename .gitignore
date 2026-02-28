@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Log files
+*.log
+serial_log_*.txt
+
+# Configuration files
+serial_tool_config.json
+
+# Images
+siba_background.png
+
+# OS generated files
+Thumbs.db
+.DS_Store
+
+# IDE files
+.vscode/
+.idea/
